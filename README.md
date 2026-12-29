@@ -1,7 +1,7 @@
-<p align="center"><img src="banner.svg" alt="Dinesan Salimkumar, Full-Stack Data Engineer" width="100%"></p>
+<p align="center"><img src="banner-galaxy.svg" alt="Dinesan Salimkumar, Full-Stack Data Engineer" width="100%"></p>
 
 <p align="center">
-  <a href="https://idineshs.github.io"><img src="https://img.shields.io/badge/Portfolio-3DF5FF?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portfolio"></a>
+  <a href="https://idineshs.github.io"><img src="https://img.shields.io/badge/Portfolio-3DF5FF?style=for-the-badge&logo=github&logoColor=black" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/idineshs/"><img src="https://img.shields.io/badge/LinkedIn-9D6BFF?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:dinesans@outlook.com"><img src="https://img.shields.io/badge/Email-0b1024?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
 </p>
@@ -19,18 +19,18 @@ while curious:
 
 ## Toolbox
 
-![Python](https://img.shields.io/badge/Python-0b1024?style=flat-square&logo=python&logoColor=3DF5FF)
-![SQL](https://img.shields.io/badge/SQL-0b1024?style=flat-square)
-![Snowflake](https://img.shields.io/badge/Snowflake-0b1024?style=flat-square&logo=snowflake&logoColor=3DF5FF)
-![dbt](https://img.shields.io/badge/dbt-0b1024?style=flat-square&logo=dbt&logoColor=3DF5FF)
-![Airflow](https://img.shields.io/badge/Airflow-0b1024?style=flat-square&logo=apacheairflow&logoColor=3DF5FF)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-0b1024?style=flat-square)
-![PySpark](https://img.shields.io/badge/PySpark-0b1024?style=flat-square&logo=apachespark&logoColor=3DF5FF)
-![BigQuery](https://img.shields.io/badge/BigQuery-0b1024?style=flat-square&logo=googlebigquery&logoColor=3DF5FF)
-![Power BI](https://img.shields.io/badge/Power_BI-0b1024?style=flat-square)
-![Qlik](https://img.shields.io/badge/Qlik-0b1024?style=flat-square&logo=qlik&logoColor=3DF5FF)
-![FastAPI](https://img.shields.io/badge/FastAPI-0b1024?style=flat-square&logo=fastapi&logoColor=3DF5FF)
-![Streamlit](https://img.shields.io/badge/Streamlit-0b1024?style=flat-square&logo=streamlit&logoColor=3DF5FF)
+![Python](https://img.shields.io/badge/Python-1b2448?style=flat-square&logo=python&logoColor=3DF5FF)
+![SQL](https://img.shields.io/badge/SQL-1b2448?style=flat-square)
+![Snowflake](https://img.shields.io/badge/Snowflake-1b2448?style=flat-square&logo=snowflake&logoColor=3DF5FF)
+![dbt](https://img.shields.io/badge/dbt-1b2448?style=flat-square&logo=dbt&logoColor=3DF5FF)
+![Airflow](https://img.shields.io/badge/Airflow-1b2448?style=flat-square&logo=apacheairflow&logoColor=3DF5FF)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-1b2448?style=flat-square)
+![PySpark](https://img.shields.io/badge/PySpark-1b2448?style=flat-square&logo=apachespark&logoColor=3DF5FF)
+![BigQuery](https://img.shields.io/badge/BigQuery-1b2448?style=flat-square&logo=googlebigquery&logoColor=3DF5FF)
+![Power BI](https://img.shields.io/badge/Power_BI-1b2448?style=flat-square)
+![Qlik](https://img.shields.io/badge/Qlik-1b2448?style=flat-square&logo=qlik&logoColor=3DF5FF)
+![FastAPI](https://img.shields.io/badge/FastAPI-1b2448?style=flat-square&logo=fastapi&logoColor=3DF5FF)
+![Streamlit](https://img.shields.io/badge/Streamlit-1b2448?style=flat-square&logo=streamlit&logoColor=3DF5FF)
 
 ## Projects
 
